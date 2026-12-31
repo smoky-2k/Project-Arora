@@ -1,0 +1,14 @@
+# Arduino build output
+build/
+*.bin
+*.elf
+*.map
+
+# Editors and systems
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Music stays on the SD card
+*.mp3
+*.lrc
